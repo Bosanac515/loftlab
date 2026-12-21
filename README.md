@@ -8,6 +8,7 @@ A 3D planner for a future apartment. It's one HTML file with no build step. Thre
 - **Walk around**: press **F**. Use W A S D to move, drag to look, and Shift to run. Click a piece to pick it up, Q and E turn it, and click again to set it down. T takes the spiral stair, and Esc leaves.
 - **Add** furniture from the catalog, which is color-coded by rough price, or add your own piece with exact inches. Posters slide along walls.
 - **Settings** (gear icon) covers render quality, grid and snap, rotation snap, wall cutaway, the handles, clipping, your height and bedroom names.
+- **Work on one bedroom**: click Bedroom 1, 2 or 3 at the top. Turn walls on, cut away or off, hide everyone else's stuff, and use **Close-up** to hide the side panel and zoom in. Changes go straight into the full layout.
 - **Rough cost** on the Designs tab adds up prices by room and splits shared spaces three ways.
 
 ## Share with roommates
@@ -16,6 +17,8 @@ A 3D planner for a future apartment. It's one HTML file with no build step. Thre
 3. **Designs** saves named layouts in your browser.
 
 Layouts are saved in each person's own browser. Nothing is uploaded.
+
+The Designs tab also keeps copies of your last 10 sessions, and **Download backup** saves everything (layout, designs, sessions, your own pieces, settings) to one file you can restore later. Saves carry a version number, so older saves keep loading after the planner is updated.
 
 ## Files
 - `index.html` is the app.

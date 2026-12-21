@@ -1,6 +1,6 @@
-# Chamberlain Lofts 401 planner
+# Apartment Loft planner
 
-A 3D planner for our apartment at Chamberlain Lofts (unit 401, Ames). It's one HTML file with no build step. Three.js loads from a CDN.
+A 3D planner for a future apartment. It's one HTML file with no build step. Three.js loads from a CDN.
 
 ## Use it
 - **Orbit** by dragging, **pan** by right-dragging, and **zoom** by scrolling. Keys **1–7** jump to views: plan, living, kitchen, catwalk, then Aden's, Thomas's and Pravin's rooms. **0** is the overview.

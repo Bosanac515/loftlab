@@ -8,8 +8,14 @@ A 3D planner for a future apartment. It's one HTML file with no build step. Thre
 - **Walk around**: press **F**. Use W A S D to move, drag to look, and Shift to run. Click a piece to pick it up, Q and E turn it, and click again to set it down. T takes the spiral stair, and Esc leaves.
 - **Add** furniture from the catalog, which is color-coded by rough price, or add your own piece with exact inches. Posters slide along walls.
 - **Settings** (gear icon) covers render quality, grid and snap, rotation snap, wall cutaway, the handles, clipping, your height and bedroom names.
-- **Work on one bedroom**: click Bedroom 1, 2 or 3 at the top. Turn walls on, cut away or off, hide everyone else's stuff, and use **Close-up** to hide the side panel and zoom in. Changes go straight into the full layout.
-- **Rough cost** on the Designs tab adds up prices by room and splits shared spaces three ways.
+- **Design one room** takes a single room out of the apartment and puts it on a turntable: the three bedrooms, living room, kitchen or upstairs landing. Orbit around it, hit **Spin**, and walls facing you disappear. Anything you add lands in that room. The Designs tab shows looks for just that room, so you can mix a gamer living room with a cozy bedroom, and Save keeps only that room.
+- **Ready-made designs** on the Designs tab: Cheapest that works, Smart budget, Gamer den, Cozy warm, Clean minimal and Hangout. All of them are built around furniture that's already owned. Undo brings back your old layout.
+- **Measure** (or **M**) rolls out a tape measure between two spots. It grabs onto walls and furniture edges. Tap a finished tape to put it away.
+- **Compare** shows two designs in the same view with a slider between them, plus cost and what's different.
+- **Plan** makes a printable floor plan of both floors with sizes, numbered pieces, and how far each piece sits from the walls. Print it or save it as a PDF.
+- **Photo** (or **P**) renders a clean picture with soft shadows and background blur. Pick a shape, a color look and the time of day, then click something to focus on it.
+- **Budget** (or **B**) is the cost calculator. For each piece, pick buy new, buy used, already own or skip, fix the price, choose who pays, and tick it off once bought. It adds sales tax on new items and delivery, totals each person's share, links to IKEA and Marketplace, and copies a shopping list or downloads a spreadsheet.
+- **Layout check** on the Designs tab lists anything that overlaps or blocks a door, closet or walkway, and anything upstairs that probably won't fit up the spiral stair in one piece.
 
 ## Share with roommates
 1. Go to **Share**, choose a room or the whole apartment, and use **Copy link** (or copy the code).
@@ -26,4 +32,4 @@ The Designs tab also keeps copies of your last 10 sessions, and **Download backu
 - `robots.txt` and the page's `noindex` tag ask search engines to stay away.
 - `.nojekyll` tells GitHub Pages to serve the files as they are.
 
-All sizes are approximate.
+All sizes are approximate. Prices are US list prices from late 2026 and change often; used prices are a guess at half of new.

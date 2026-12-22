@@ -79,7 +79,7 @@ table.ct{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
 <header>
 <div><h1>Loft <span>Lab</span></h1><p>3D apartment layout planner</p></div>
 <div class="mates" id="mates"></div>
-<div class="act"><button id="bUndo" title="Undo (Ctrl+Z)">Undo</button><button id="bRedo" title="Redo (Ctrl+Shift+Z)">Redo</button><button id="bBudget" title="Budget and shopping list (B)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg>Budget <b id="budTot">$0</b></button><button id="bSet" title="Settings"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button><button id="bShare">Share</button></div>
+<div class="act"><button id="bUndo" title="Undo (Ctrl+Z)">Undo</button><button id="bRedo" title="Redo (Ctrl+Shift+Z)">Redo</button><button id="bBudget" title="Budget and shopping list (B)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg>Budget <b id="budTot">$0</b></button><button id="bTour" title="A tour that plays itself"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Tour</button><button id="bSet" title="Settings"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button><button id="bShare">Share</button></div>
 </header>
 
 <style>
@@ -261,6 +261,9 @@ textarea{width:100%;height:90px;padding:8px;font:12px/1.4 ui-monospace,monospace
 .pvR{display:inline-flex}.pvR button{border-radius:9px 0 0 9px;border-right:0}.pvR select{border-radius:0 9px 9px 0;min-height:38px;font-size:14px;padding:0 4px;background:var(--panel)}.previewing .tl,.previewing #insp{display:none!important}
 .pcard .own{color:#2f9a5c;font-weight:600}.pcard .th{cursor:pointer}.pcard .acts{display:flex;gap:6px;flex-wrap:wrap}.pcard .acts button{min-height:34px;font-size:13px;padding:0 11px}
 #useTip{position:absolute;left:50%;top:calc(50% + 22px);transform:translateX(-50%);z-index:3;pointer-events:none;background:rgba(20,22,25,.82);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;white-space:nowrap}
+.previewing .labels{display:none}:is(.walking,.studio,.photoing,.comparing,.previewing) #welcome{display:none}
+#welcome{position:absolute;right:14px;bottom:14px;z-index:6;width:min(300px,calc(100% - 28px));background:var(--panel);color:var(--ink);border-radius:14px;padding:14px 16px;box-shadow:0 14px 44px rgba(0,0,0,.45)}#welcome b{font-size:17px}#welcome p{margin:4px 0 10px;color:var(--mute);font-size:14px}#welcome button.on{background:var(--accent,#c4553a);border-color:transparent;color:#fff}
+#flyPad{position:absolute;right:22px;bottom:150px;z-index:4;display:grid;gap:10px}#flyPad[hidden]{display:none}#flyPad button{width:56px;height:56px;border-radius:50%;justify-content:center;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.4);color:#fff;touch-action:none;user-select:none}@media(max-width:720px){#fpBar label:first-child{display:none}}
 #joy{position:absolute;left:22px;bottom:142px;width:116px;height:116px;border-radius:50%;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);z-index:4;touch-action:none}#joy i{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:rgba(255,255,255,.75)}
 .meas small{font-weight:600;opacity:.8;margin-left:5px}.meas.live{background:#e8b400;color:#17191c}
 #cmp{position:absolute;inset:0;z-index:4;pointer-events:none}#cmp>*{pointer-events:auto}
@@ -298,7 +301,7 @@ textarea{width:100%;height:90px;padding:8px;font:12px/1.4 ui-monospace,monospace
 <div class="ov bl">
 <button id="bWalk" title="First-person walk (F)">Walk around</button>
 <label class="tod">Time <input id="tTime" type="range" min="0" max="100" value="25" aria-label="Time of day"><b id="tTimeV"></b></label>
-<span id="fpBar" class="row" hidden><label class="tod">Your height <input id="fpEye" type="range" min="54" max="80" value="72" aria-label="Your height in inches"><b id="fpEyeV"></b></label><button id="fpStairs" title="T">Jump floors</button><button id="fpExit">Exit walk</button></span>
+<span id="fpBar" class="row" hidden><label class="tod">Your height <input id="fpEye" type="range" min="54" max="80" value="72" aria-label="Your height in inches"><b id="fpEyeV"></b></label><label class="tod">Speed <input id="fpSpd" type="range" min="1" max="15" value="3" aria-label="Speed in miles per hour"><b id="fpSpdV"></b></label><button id="fpFly" title="V" aria-pressed="false">Spectate</button><button id="fpStairs" title="T">Jump floors</button><button id="fpExit">Exit walk</button></span>
 <span id="focusBar" class="row" hidden><span class="tod"><i class="dot" id="fDot"></i><select id="fRoom" aria-label="Room"></select><span id="fCost"></span></span>
 <span class="sg" id="fWalls" role="group" aria-label="Walls"><button data-w="cut">Cut away</button><button data-w="on">All walls</button><button data-w="off">No walls</button></span>
 <button id="fSpin" aria-pressed="false" title="Turn the room slowly">Spin</button>
@@ -306,7 +309,8 @@ textarea{width:100%;height:90px;padding:8px;font:12px/1.4 ui-monospace,monospace
 <button id="fBig" aria-pressed="false" title="Hide the side panel and get closer">Close-up</button><label class="tod">Zoom <input id="fZoom" type="range" min="25" max="170" value="100" aria-label="Distance from the room"></label><button id="fExit" class="on">← Whole apartment</button></span>
 <div id="hint">Drag to orbit · right-drag to pan · scroll to zoom · drag furniture, or use its arrows and ring · click doors and curtains · Design one room takes a room out by itself · keys: H home, 1–7 views, M tape, P photo, B budget</div>
 </div>
-<div id="xh" hidden></div><div id="useTip" hidden></div><div id="joy" hidden><i></i></div>
+<div id="welcome" hidden><b>New here?</b><p>Watch a two-minute tour. It plays right in the planner and doesn't change anything.</p><div class="row"><button class="on" id="wGo">Watch the tour</button><button id="wNo">No thanks</button></div></div>
+<div id="xh" hidden></div><div id="useTip" hidden></div><div id="joy" hidden><i></i></div><div id="flyPad" hidden><button id="flyUp" aria-label="Fly up">▲</button><button id="flyDn" aria-label="Fly down">▼</button></div>
 <div id="pvBar" hidden><div><small id="pvK">Preview</small><b id="pvN"></b></div><button id="pvAll" class="on">Use for the whole place</button><span class="pvR"><button id="pvOne">Only</button><select id="pvRoom" aria-label="Room"></select></span><button id="pvCmp">Compare</button><button id="pvX">Close</button></div>
 <div id="cmp" hidden>
 <div id="cmpLine"><button id="cmpGrip" role="slider" aria-label="Slide between the two designs" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">⇔</button></div>
@@ -327,6 +331,7 @@ textarea{width:100%;height:90px;padding:8px;font:12px/1.4 ui-monospace,monospace
 <div id="insp" hidden>
 <div class="h"><b id="iName"></b><span class="chip" id="iOwner"></span><button class="x" id="iClose" aria-label="Deselect">×</button></div>
 <div id="iDims"></div><div id="iDesc" class="note"></div><div id="iStat"></div><div id="iNear"></div><div id="iMount" class="mount" hidden></div>
+<button id="iCub" style="margin:8px 0" hidden></button>
 <div class="form">
 <label>Width "<input id="eW" type="number" min="1" max="300" step="0.5"></label>
 <label><span id="eDl">Depth "</span><input id="eD" type="number" min="0.1" max="300" step="0.1"></label>
@@ -375,11 +380,11 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}};
 // carry over saves from the first version of the planner
 for(const [n,o] of [[KEY,'cl401.layout.v1'],[DKEY,'cl401.designs'],[MKEY,'cl401.mycat']])try{const v=localStorage.getItem(o);if(v!=null){if(localStorage.getItem(n)==null)localStorage.setItem(n,v);localStorage.removeItem(o)}}catch{}
-const DEF={quality:'balanced',grid:true,snap:1,rsnap:15,block:true,paths:true,labels:true,ducts:true,gizmo:true,cutExt:true,cutInt:true,cutDoors:true,height:72,names:['','',''],tax:7,deliv:69,other:0,melt:true,vib:108,qset:false,fun:false,out:false,sound:true};
+const DEF={quality:'balanced',grid:true,snap:1,rsnap:15,block:true,paths:true,labels:true,ducts:true,gizmo:true,cutExt:true,cutInt:true,cutDoors:true,height:72,names:['','',''],tax:7,deliv:69,other:0,melt:true,vib:108,qset:false,walkv:3,flyv:12,fun:false,out:false,sound:true};
 const S={...DEF,...store.get(SKEY,{})};if(!Array.isArray(S.names)||S.names.length!==3)S.names=['','',''];
 let ready=false,awake=90;const rf={D:null,still:0}; // the page only draws while awake; anything that changes the picture calls wake()
 function wake(n=24){if(n>awake)awake=n;if(rf.D)rf.D=null;rf.still=0}
-const EXT={surf:[],tick:[],time:null,use:null,useLabel:null,panel:{}}; // where the optional add-on files plug in
+const EXT={surf:[],leaf:[],tick:[],time:null,use:null,useLabel:null,panel:{}}; // where the optional add-on files plug in
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2400)}
 
 /* ---------- geometry checks ---------- */
@@ -495,7 +500,7 @@ const CY=(x,z,y0,h,r,m,seg=28)=>{const me=new THREE.Mesh(new THREE.CylinderGeome
 const tiled=(m,rx,ry)=>{const t=m.map.clone();t.repeat.set(rx,ry);t.needsUpdate=true;return new THREE.MeshStandardMaterial({map:t,roughness:m.roughness})}; // box faces map a texture once, so scale it to the wall
 const onExt=(me,nx,nz)=>exts.find(e=>e.lv===0&&e.n[0]===nx&&e.n[1]===nz).g.attach(me);
 const onWall=(me,x,z)=>{const w=intWalls.find(w=>w.lv===0&&x>=w.r[0]-.05&&x<=w.r[2]+.05&&z>=w.r[1]-.05&&z<=w.r[3]+.05);(w?w.m:G[0]).attach(me)};
-ob(0,'Tub',R(0,11.7,5.4,W));B(0,11.7,5.4,11.98,0,1.6,white);B(0,W-.2,5.4,W,0,1.6,white);B(0,11.98,.28,W-.2,0,1.6,white);B(5.12,11.98,5.4,W-.2,0,1.6,white);B(.28,11.98,5.12,W-.2,0,.45,mat('#eef1f1',{roughness:.2}));
+ob(0,'Tub',R(0,11.7,5.4,W));B(.05,11.7,5.4,11.98,0,1.6,white);B(.05,W-.2,5.4,W-.06,0,1.6,white);B(.05,11.98,.28,W-.2,0,1.6,white);B(5.12,11.98,5.4,W-.2,0,1.6,white);B(.28,11.98,5.12,W-.2,0,.45,mat('#eef1f1',{roughness:.2}));
 {const tw=tiled(btM,(W-11.7)/1.33,3.9),ts=tiled(btM,5.6/1.33,3.9);onExt(B(0,11.7,.03,W,1.6,6.8,tw),-1,0);onExt(B(0,W-.03,5.6,W,1.6,6.8,ts),0,1);onWall(B(5.57,11.7,5.6,W,1.6,6.8,tw),5.62,12.5)}
 onExt(B(0,11.72,5.57,11.78,6.55,6.62,chrome),-1,0);B(3.3,11.74,5.5,11.77,2.1,6.55,mat('#f4f1ea',{roughness:.95}));
 onExt(B(0,12.82,.32,12.9,5.62,5.7,chrome),-1,0);onExt(CY(.36,12.86,5.4,.16,.24,chrome),-1,0);onExt(B(0,12.82,.38,12.9,1.95,2.03,chrome),-1,0);
@@ -554,7 +559,7 @@ function slideDoor(lv,[x0,z0,x1,z1],dx,dz,h=7){const y=lvY(lv),g=new THREE.Group
 function swingDoor(lv,hx,hz,len,shut,open,h=7){const g=new THREE.Group(),m=new THREE.Mesh(new THREE.BoxGeometry(len,h,.15),cherry);m.position.set(len/2,h/2,0);g.add(m);g.position.set(hx,lvY(lv),hz);const turn=Math.atan2(Math.sin(open-shut),Math.cos(open-shut));
   for(const s of [-1,1]){const kn=new THREE.Mesh(new THREE.SphereGeometry(.09,14,10),chrome);kn.position.set(len*.4,-.4,s*.17);m.add(kn);for(const yy of [-h*.24,h*.22]){const p=new THREE.Mesh(new THREE.BoxGeometry(len*.72,h*.38,.03),dkCherry);p.position.set(0,yy,s*.08);m.add(p)}}
   const ex=hx+Math.cos(shut)*len,ez=hz-Math.sin(shut)*len;
-  return regDoor(lv,g,o=>g.rotation.y=shut+turn*o,R(Math.min(hx,ex)-.15,Math.min(hz,ez)-.15,Math.max(hx,ex)+.15,Math.max(hz,ez)+.15),[(hx+ex)/2,(hz+ez)/2])}
+  return (d=>(d.solid=g,d))(regDoor(lv,g,o=>g.rotation.y=shut+turn*o,R(Math.min(hx,ex)-.15,Math.min(hz,ez)-.15,Math.max(hx,ex)+.15,Math.max(hz,ez)+.15),[(hx+ex)/2,(hz+ez)/2]))}
 function curtainD(lv,x0,z0,x1,z1,h=7.8,toStart){const len=Math.hypot(x1-x0,z1-z0),ge=new THREE.PlaneGeometry(len,h,48,1),p=ge.attributes.position;
   for(let i=0;i<p.count;i++)p.setZ(i,Math.sin(p.getX(i)*9)*.07);ge.computeVertexNormals();
   const m=new THREE.Mesh(ge,curtM),g=new THREE.Group();g.add(m);g.position.set(x0,lvY(lv)+h/2+.1,z0);g.rotation.y=-Math.atan2(z1-z0,x1-x0);
@@ -632,15 +637,18 @@ let grids=[];
 function makeGrids(){for(const g of grids){g.parent.remove(g);g.traverse(o=>o.geometry?.dispose())}grids=[grid(0),grid(1)]}
 
 /* ---------- catalog ---------- */
-const WALLK=new Set(['skis','poster','canvas','mirror','neon','led','lights','clock','dart','hoop','wshelf']),TOPK=new Set(['router','laptop','disco','tvtop','monitor','tlamp','micro','sbar','console','pc','lava']),SURF=new Set(['table','dresser','tvdres','nst2','box','ldesk','rtable']);
-const KINDS=new Set(['box','mattress','bed','mybed','nst2','futon','tvdres','poang','router','laptop','capy','disco','skis','skate','xmas','sofa','sect','table','ldesk','stool','chair','ochair','shelf','rack','tv','tvtop','monitor','tlamp','micro','lamp','plant','rug','dresser','cyl','bean','poster','canvas','mirror','neon','led','lights','pin',
+const WALLK=new Set(['skis','poster','canvas','mirror','neon','led','lights','clock','dart','hoop','wshelf']),TOPK=new Set(['trilap','tball','dock','kbd','gconsole','router','laptop','disco','tvtop','monitor','tlamp','micro','sbar','console','pc','lava']),SURF=new Set(['table','dresser','tvdres','nst2','box','ldesk','rtable']);
+const KINDS=new Set(['trilap','tball','dock','kbd','gconsole','box','mattress','bed','mybed','nst2','futon','tvdres','poang','router','laptop','capy','disco','skis','skate','xmas','sofa','sect','table','ldesk','stool','chair','ochair','shelf','rack','tv','tvtop','monitor','tlamp','micro','lamp','plant','rug','dresser','cyl','bean','poster','canvas','mirror','neon','led','lights','pin',
   'clock','dart','hoop','wshelf','sbar','console','pc','lava','rtable','tread','bike','cage','tank','guitar','arcade','pinball','pool','pong','claw','vend','hottub','dino','bear','cone','cutout','boxes','hammock','person','canopy','loftbed','bunk','rbed']);
 const flags=s=>(s.wall=WALLK.has(s.kind),s.top=TOPK.has(s.kind),s);
 // [key, name, width", depth", height", shape, color, rough new price $, fun]. Prices are ballpark, for budgeting only.
 const CAT=[
  ['Your stuff',[['mybed','My bed (frame + queen)',60,82,37,'mybed','#2b2b2d',0],['mynst','My nightstand',16,16,23.5,'nst2','#1b1b1d',0],['myfuton','My futon (DHP Emily 76")',76.5,34,33,'futon','#1a1a1c',0],
-   ['mytvd','My TV dresser (3 drawers)',76,18,36,'tvdres','#17181a',0,0,{approx:1}],['hisense','Hisense 55" M7 TV',48.3,11,30.4,'tvtop','#0e0f11',0],
-   ['owntxl','Twin XL bed (already owned)',40,82,36,'bed','#5b6470',0,0,{approx:1}],['ownfull','Full bed (already owned)',56,79,38,'bed','#6b5a4a',0,0,{approx:1}]]],
+   ['mytvd','My TV dresser (3 drawers)',72,17,27,'tvdres','#141517',0],['hisense','Hisense 55" M7 TV',48.3,11,30.4,'tvtop','#0e0f11',0],
+   ['owntxl','Twin XL bed (already owned)',40,82,36,'bed','#5b6470',0,0,{approx:1}],['ownfull','Full bed (already owned)',56,79,38,'bed','#6b5a4a',0,0,{approx:1}],
+   ['mylap','My laptop + 3-screen extender',40,13,11,'trilap','#17181b',0,0,{approx:1}],['mymon','23" monitor (owned)',21,7,16.5,'monitor','#151619',0,0,{approx:1}],['mydock','Docking station',8,3.2,1.3,'dock','#2a2c30',0,0,{approx:1}],['myball','Trackball mouse',4,5.2,2,'tball','#33363c',0,0,{approx:1}],
+   ['ownlap','Laptop (already owned)',14,10,9.5,'laptop','#25272c',0,0,{approx:1}],['ownmon','27" monitor (owned)',24,8,18,'monitor','#101114',0,0,{approx:1}],['ownmon2','24" monitor (owned)',21.5,8,17,'monitor','#17181b',0,0,{approx:1}],['ownkbd','Gaming keyboard',17.5,5.5,1.4,'kbd','#17181b',0,0,{approx:1}],
+   ['xsx','Xbox Series X',5.94,5.94,11.85,'gconsole','#17181a',0],['xss','Xbox Series S',10.8,5.9,2.6,'gconsole','#eef0f1',0],['xone','Xbox One',13.1,10.8,3.1,'gconsole','#1c1d20',0]]],
 
  ['Budget picks: IKEA & cheap',[
    ['ik_tarvaset','TARVA queen bed + Zinus mattress',64,82,36,'bed','#e9dcc2',418.99,0,{src:'IKEA',parts:[{n:'TARVA queen bed frame + LURÖY slats',p:199,src:'IKEA',url:'https://www.ikea.com/us/en/p/tarva-bed-frame-white-stained-luroey-s59553956/'},{n:'Zinus 10" memory foam mattress, queen',p:219.99,src:'Target',url:'https://www.target.com/p/-/A-1009025145',nu:1}]}],
@@ -715,7 +723,9 @@ const specOf=it=>it.cu||SPEC[it.k];
 const DESC={mybed:'Your bed: 60"×82" frame, 7" base, top of mattress at 17", 37" headboard.',mynst:'Your black hairpin-leg nightstand: 16"×16", 23.5" tall, open shelf and a drawer.',
  hisense:'Your Hisense 55" M7 on its own feet. Size comes from similar 55" Hisense models, so check your manual. Drag it onto a stand or dresser and it sits on top.',
  myfuton:'Your futon: DHP Emily with arms, black faux leather, tag model 2175009. 76.5" wide, 34" deep, 33" tall, seat at 15.5". The backrest is meant to click down flat to about 43" deep, so leave that much room if you use it.',
- mytvd:'Your black TV dresser: three drawers with round knobs, an open cubby over each one, chunky square legs. 36" tall and about as wide as the futon. The 18" depth is a guess, so measure it and fix the number here.',
+ mytvd:'Your all-black TV dresser: 72" wide, 17" deep, 27" tall. Three drawers with an open cubby over each one. Game consoles you drop on it slide into a cubby if they fit.',
+ mylap:'Your laptop with the fold-out extender on it, so three screens in a row. The laptop and extender sizes are guesses for a 15.6" laptop: fix them once you measure.',mymon:'Your 23" monitor.',mydock:'One cable from here runs the monitors, keyboard and mouse.',myball:'You roll the ball with your thumb, so it never needs mouse-pad room.',ownlap:'A laptop a roommate is bringing. Size is for a typical 15.6" one.',ownmon:'A 27" monitor a roommate is bringing.',ownmon2:'A monitor a roommate is bringing. 24" is a guess.',ownkbd:'A light-up gaming keyboard.',
+ xsx:'Stands upright next to the TV. Too tall for the cubbies unless you lay it down.',xss:'Fits in a TV dresser cubby or next to the TV.',xone:'Fits in a TV dresser cubby. Leave air around it, it runs warm.',
  owntxl:'A twin XL a roommate is bringing. The mattress is 38"×80"; the frame size here is a guess.',ownfull:'A full bed a roommate is bringing. The mattress is 54"×75"; the frame size here is a guess. Change it once you know.',
  tvstand:'Drag a TV onto it and the TV sits on top.',p1824:'Paper poster.',p2436:'Paper poster.',c2436:'Stretched canvas.',c3648:'Big stretched canvas. Best spot: the tall wall over the kitchen and living room.',
  tap:'Fabric tapestry. A cheap way to fill the double-height wall.',flag:'Fabric flag.',mirror:'Full-length mirror. Leaning it on the floor is easiest in a rental, and it makes a windowless room feel bigger.',
@@ -813,7 +823,7 @@ function makeKind(g,k,w,d,h,c,it,s){
       for(let i=0;i<3;i++)for(let j=0;j<2;j++){const x=(i-1)*(iw-.04)/3;rb((iw-.04)/3-.012,.46,sd/2-.012,q*(iw/2+.01)+x,.82,d/2-sd/2*(j+.5)-.03,lm,.09);
         const m=rb((iw-.04)/3-.012,(h-1.3)/2-.012,.42,0,0,0,lm,.1);g.remove(m);m.position.set(x,(h-1.3)/2*(j+.5),0);back.add(m)}}break}
   // black TV dresser from photos: three drawers with round knobs, an open cubby above each, chunky square legs
-  case 'tvdres':{const bm=mat(c,{roughness:.42}),kn=mat('#b8b1a4',{metalness:.85,roughness:.28}),t=.1,lh=h*.17,y0=lh+h*.05,yt=h-h*.045,dh=(yt-y0)*.5,cw=(w-t)/3;
+  case 'tvdres':{const bm=mat(c,{roughness:.42}),kn=mat('#1e1f22',{metalness:.5,roughness:.35}),t=.1,lh=h*.17,y0=lh+h*.05,yt=h-h*.045,dh=(yt-y0)*.5,cw=(w-t)/3;
     for(const sx of[-1,1])for(const sz of[-1,1]){b(.26,lh,.26,sx*(w/2-.18),0,sz*(d/2-.18),bm)}b(w,y0-lh,d-.04,0,lh,0,bm);b(w+.06,h-yt,d+.04,0,yt,0,bm);b(w-.05,yt-y0,.04,0,y0,-d/2+.03,mat('#0e0f10'));
     for(let i=0;i<=3;i++)b(t,yt-y0,d-.06,-w/2+t/2+i*cw,y0,0,bm);b(w-t,.07,d-.06,0,y0+dh,0,bm);
     for(let i=0;i<3;i++){const x=(i-1)*cw;rb(cw-t-.05,dh-.05,.08,x,y0+.025,d/2-.05,mat(tint(c,.05),{roughness:.36}),.02);const s1=cy(.022,.03,.1,x,0,0,kn,14);s1.rotation.x=Math.PI/2;s1.position.set(x,y0+dh/2,d/2+.03);sp(.062,x,y0+dh/2,d/2+.1,1,1,.55,kn)}break}
@@ -829,6 +839,15 @@ function makeKind(g,k,w,d,h,c,it,s){
   case 'tv':b(w,h,d,0,0,0);b(.35,.3,.3,0,h,-.1,'#222');b(57/12,33/12,.12,0,h+.3,-.1,'#111');break;
   case 'tvtop':for(const q of[-1,1])b(.3,.12,d*.9,q*w*.36,0,0,'#222');b(w,h-.3,.22,0,.3,0,'#0e0f11');b(w*.96,(h-.3)*.92,.02,0,.3+(h-.3)*.04,.12,'#1b2433').name='screen';break;
   case 'monitor':rb(w*.4,.05,d,0,0,0,'#222',.02);b(.12,h*.4,.12,0,.05,-d*.2,'#222');rb(w,h*.62,.12,0,h*.38,0,'#111',.03);b(w*.95,h*.55,.01,0,h*.415,.062,glow('#1c3e66',.55)).name='screen';break;
+  // laptop with a fold-out screen on each side
+  case 'trilap':{const lw=w*.355,sw=w*.31,sh=(h*.84);rb(lw,.06,d*.72,0,0,d*.1,c,.02);b(lw*.88,.01,d*.36,0,.06,d*.04,'#2a2c30');
+    const scr=(x,z,ry,ww)=>{const l=new THREE.Group();l.position.set(x,.06,z);l.rotation.set(-.2,ry,0,'YXZ');g.add(l);const p=rb(ww,sh,.05,0,0,0,c,.02),q=b(ww*.94,sh*.88,.01,0,sh*.06,.032,glow('#2f5f9e',.7));q.name='screen';l.add(p,q)};
+    scr(0,-d*.27,0,lw);const a=.42;for(const q of[-1,1])scr(q*(lw/2+Math.cos(a)*sw/2),-d*.27+Math.sin(a)*sw/2,-q*a,sw);break}
+  case 'tball':{const m=sp(w/2,0,h*.36,0,1,h*.72/w,d/w,mat(c,{roughness:.5}));sp(w*.23,-w*.24,h*.62,-d*.04,1,1,1,mat('#4c78d6',{roughness:.12,metalness:.3}));break}
+  case 'dock':rb(w,h,d,0,0,0,c,.02);for(let i=0;i<4;i++)b(w*.1,h*.28,.01,-w*.3+i*w*.17,h*.36,d/2+.002,'#08090a');b(.03,.03,.01,w*.4,h*.4,d/2+.003,glow('#7fe0ff',1));break;
+  case 'kbd':{rb(w,h*.6,d,0,0,0,c,.02);const t=ctex(560,x=>{x.scale(1,560/176);x.fillStyle='#0c0d10';x.fillRect(0,0,560,176);for(let r=0;r<5;r++)for(let i=0;i<15;i++){if(r===4&&i>3&&i<9){if(i===4){x.fillStyle='hsl(150 90% 62%)';x.fillRect(8+i*36.4,8+r*33,34*5,27)}continue}x.fillStyle=`hsl(${(i*22+r*16)%360} 92% 62%)`;x.fillRect(8+i*36.4,8+r*33,31,27);x.fillStyle='#17181c';x.fillRect(10+i*36.4,10+r*33,27,22)}});
+    const m=new THREE.Mesh(new THREE.PlaneGeometry(w*.97,d*.93),new THREE.MeshStandardMaterial({map:t,emissive:'#ffffff',emissiveMap:t,emissiveIntensity:.8,roughness:.5}));m.rotation.x=-Math.PI/2;m.position.y=h*.6+.006;g.add(m);break}
+  case 'gconsole':{rb(w,h,d,0,0,0,mat(c,{roughness:.55}),.03);const up=h>w;b(up?.02:w*.42,up?h*.4:.02,.01,up?-w*.2:-w*.2,up?h*.3:h*.55,d/2+.002,'#050506');b(.035,.035,.01,w*.34,up?h*.86:h*.45,d/2+.003,glow('#ffffff',1.1));break}
   case 'tlamp':{b(w*.5,.08,d*.5,0,0,0,'#333');b(.05,h*.6,.05,0,.08,0,'#333');const m=new THREE.Mesh(new THREE.CylinderGeometry(w*.35,w*.5,h*.35,20),shadeM);m.position.y=h*.82;g.add(m);lamp(g,h*.82,9);break}
   case 'micro':b(w,h,d,0,0,0);b(w*.6,h*.7,.02,-w*.12,h*.15,d/2,'#111');break;
   case 'lamp':{b(.9,.08,.9,0,0,0);b(.07,h-1,.07,0,0,0);const m=new THREE.Mesh(new THREE.CylinderGeometry(.45,.6,1.1,20),shadeM);m.position.y=h-.55;g.add(m);lamp(g,h-.7,14);break}
@@ -936,7 +955,10 @@ function roomOf(it){const s=specOf(it),x=s.wall?it.x+Math.sin(it.r)*.4:it.x,z=s.
   for(const r of ROOMS)if(r.lv===it.lv&&r.polys.some(p=>inside(x,z,p)))return r.id;return 'shared'}
 // chairs and stools may tuck under desks and tables
 const tucks=(a,b)=>['ochair','chair','stool'].includes(a.kind)&&['table','ldesk','rtable','loftbed'].includes(b.kind);
-const layer=it=>specOf(it).top&&it.on?'on'+it.on:'floor';
+const CUBBY=s=>{const h=s.h*IN,lh=h*.17,y0=lh+h*.05,yt=h-h*.045;return {y:y0+(yt-y0)*.5+.07,h:(yt-y0)*.5-.07,w:(s.w*IN-.1)/3-.1,step:(s.w*IN-.1)/3}};
+function cubbyOf(it){const s=specOf(it),sp=s.kind==='gconsole'?support(it):null,t=sp&&specOf(sp);if(!t||t.kind!=='tvdres')return null;const c=CUBBY(t);return s.h*IN<c.h&&s.w*IN<c.w&&s.d<=t.d?{sp,...c}:null}
+const inCubby=it=>it.sh!==0?cubbyOf(it):null;
+const layer=it=>specOf(it).top&&it.on?'on'+it.on+(inCubby(it)?'c':''):'floor';
 function check(it,hard){const s=specOf(it);if(s.wall)return {hits:[],warn:[],near:[]};
   const P=corners(it),hits=[],warn=[],near={},ly=layer(it);
   const add=(n,poly,hole,soft)=>{if(overlap(P,poly)){(soft?warn:hits).push(n);return}if(hole||soft)return;const dd=polyDist(P,poly);if(!(n in near)||dd<near[n])near[n]=dd};
@@ -952,10 +974,11 @@ function build(it){const s=specOf(it),w=s.w*IN,d=s.d*IN,h=s.h*IN,g=new THREE.Gro
   g.userData.id=it.id;scene.add(g);objs[it.id]={g,foot,lab,el,f:/^(poster|canvas|mirror|clock|dart|wshelf|hoop)$/.test(s.kind)?fadable(g,lvY(it.lv),lvY(it.lv)+8.8):null};place(it);wake()}
 function place(it){const s=specOf(it),o=objs[it.id];if(!o)return;let y=lvY(it.lv);
   if(s.wall)y+=it.y??5;else if(s.top){const sp=support(it);it.on=sp?.id??null;if(sp)y+=specOf(sp).h*IN}
-  o.g.position.set(it.x,y,it.z);o.g.rotation.y=it.r;o.f?.y.value.set(lvY(it.lv),lvY(it.lv)+8.8);wake()}
+  let px=it.x,pz=it.z;const cb=inCubby(it);if(cb){const q=cb.sp,co=Math.cos(q.r),si=Math.sin(q.r),lx=(it.x-q.x)*co-(it.z-q.z)*si,lz=(it.x-q.x)*si+(it.z-q.z)*co,m=Math.max(-1,Math.min(1,Math.round(lx/cb.step)))*cb.step,k=(cb.w-s.w*IN)/2,cx=Math.max(m-k,Math.min(m+k,lx));px=q.x+cx*co+lz*si;pz=q.z-cx*si+lz*co;y=lvY(it.lv)+cb.y}
+  o.g.position.set(px,y,pz);o.g.rotation.y=it.r;o.f?.y.value.set(lvY(it.lv),lvY(it.lv)+8.8);wake()}
 function rebuild(it){removeObj(it);build(it);refresh()}
 function removeObj(it){const o=objs[it.id];if(!o)return;o.g.traverse(c=>lampLights.delete(c));scene.remove(o.g);o.lab.element.remove();delete objs[it.id]}
-function addItem(o){const it={id:nid++,k:o.k||null,cu:o.cu||null,x:o.x,z:o.z,r:o.r||0,lv:o.lv?1:0,y:o.y,c:o.c,img:o.img,lb:o.lb,label:o.label,note:o.note,p:o.p,b:o.b,got:o.got,pay:o.pay};for(const k of ['p','b','got','pay'])if(it[k]==null)delete it[k];if(specOf(it).wall&&it.y==null)it.y=5;items.push(it);build(it);return it}
+function addItem(o){const it={id:nid++,k:o.k||null,cu:o.cu||null,x:o.x,z:o.z,r:o.r||0,lv:o.lv?1:0,y:o.y,c:o.c,img:o.img,lb:o.lb,label:o.label,note:o.note,p:o.p,b:o.b,got:o.got,pay:o.pay,sh:o.sh};for(const k of ['p','b','got','pay','sh'])if(it[k]==null)delete it[k];if(specOf(it).wall&&it.y==null)it.y=5;items.push(it);build(it);return it}
 function removeItem(it){removeObj(it);items=items.filter(i=>i!==it)}
 
 /* ---------- inspector + refresh ---------- */
@@ -971,6 +994,7 @@ function refresh(){wake();
   $('insp').hidden=false;$('iName').textContent=it.label||s.n;
   $('iDesc').textContent=(it.label?s.n+'. ':'')+(DESC[it.k]||'');
   $('iMount').hidden=!s.wall;if(s.wall)$('iMount').textContent='Hang it with: '+mount(it);
+  $('iCub').hidden=!cubbyOf(it);$('iCub').textContent=it.sh===0?'Put it in a cubby':'Move it on top';
   $('eLbL').hidden=!s.wall;if(s.wall&&document.activeElement!==$('eLb'))$('eLb').value=lbOf(it);
   if(document.activeElement!==$('eLabel'))$('eLabel').value=it.label||'';if(document.activeElement!==$('eNote'))$('eNote').value=it.note||'';
   $('iOwner').textContent=room?room.name:'Shared';$('iOwner').style.background=room?room.color:'#7b8087';
@@ -990,7 +1014,7 @@ function refresh(){wake();
   if(s.wall){const max=Math.round(((it.lv?TOP-F2:TOP)-s.h*IN/2)*12);$('eY').max=max;$('eY').value=Math.round(it.y*12);$('eYv').textContent=`${Math.round(it.y*12)}" (${fi(it.y)})`}
   $('eNoImg').hidden=!it.img;
   if(document.activeElement!==$('eC'))$('eC').value=colorOf(it);syncGizmo()}
-function select(id){sel=id;refresh()}
+function select(id){sel=id;if(id)$('welcome').hidden=true;refresh()}
 
 /* ---------- history + saving ---------- */
 const strip=()=>JSON.stringify(items.map(({id,on,...o})=>o));
@@ -1011,13 +1035,13 @@ function clean(list){if(!Array.isArray(list))throw Error('not a list of pieces')
     let cu=null;if(o.cu&&typeof o.cu==='object'){const c=o.cu;cu=flags({n:String(c.n||'Custom piece').slice(0,40),w:cl(c.w,1,300),d:cl(c.d,.1,300),h:cl(c.h,.1,150),kind:KINDS.has(c.kind)?c.kind:'box',c:hex(c.c)||'#9aa3ab'})}
     if(!cu&&!SPEC[o.k])return [];
     const it={k:cu?null:o.k,cu,x:cl(o.x,-5,L+5),z:cl(o.z,-5,W+5),r:n(o.r),lv:o.lv?1:0};
-    if(o.y!=null)it.y=cl(o.y,0,TOP);if(o.p!=null&&o.p!=='')it.p=cl(o.p,0,100000);if(MODES[o.b])it.b=o.b;if(o.got===true)it.got=true;if(PAY(o.pay))it.pay=PAY(o.pay);if(hex(o.c))it.c=o.c;if(o.lb!=null&&o.lb!=='')it.lb=cl(o.lb,0,200);
+    if(o.y!=null)it.y=cl(o.y,0,TOP);if(o.p!=null&&o.p!=='')it.p=cl(o.p,0,100000);if(MODES[o.b])it.b=o.b;if(o.got===true)it.got=true;if(o.sh===0)it.sh=0;if(PAY(o.pay))it.pay=PAY(o.pay);if(hex(o.c))it.c=o.c;if(o.lb!=null&&o.lb!=='')it.lb=cl(o.lb,0,200);
     if(typeof o.label==='string'&&o.label.trim())it.label=o.label.trim().slice(0,40);if(typeof o.note==='string'&&o.note.trim())it.note=o.note.slice(0,500);
     if(typeof o.img==='string'&&o.img.length<800000&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(o.img))it.img=o.img;
     return [it]})}
 const P2=Math.PI/2;
 const STARTER=[{k:'mybed',x:17.15,z:10.7,r:Math.PI},{k:'mynst',x:13.95,z:13.45,r:Math.PI},{k:'ik_micke',x:11.5,z:13.32,r:Math.PI,b:'used'},{k:'och',x:11.5,z:12,b:'used'},
- {k:'mytvd',x:38.6,z:.8},{k:'hisense',x:38.6,z:.8},{k:'myfuton',x:38.6,z:9.3,r:Math.PI},{k:'ownfull',x:13,z:3.36,lv:1},{k:'owntxl',x:43.48,z:7.3,lv:1}];
+ {k:'mytvd',x:38.6,z:.72},{k:'hisense',x:38.6,z:.72},{k:'xsx',x:36,z:.72},{k:'xss',x:38.6,z:.8},{k:'xone',x:40.6,z:.72},{k:'myfuton',x:38.6,z:9.3,r:Math.PI},{k:'ownfull',x:13,z:3.36,lv:1},{k:'owntxl',x:43.48,z:7.3,lv:1}];
 
 /* ---------- visibility & cameras ---------- */
 const lvOn=lv=>mode==='both'||(mode==='lower'?lv===0:lv===1);
@@ -1196,6 +1220,7 @@ $('eB').onchange=()=>{const it=byId(sel);if(!it)return;const old=modeOf(it),v=$(
 // one button per bedroom; tap to add or drop someone from paying for a piece
 const payBtns=(it,short)=>{const P=payers(it);return ROOMS.map((r,i)=>`<button type="button" data-pay="${i+1}" style="--pc:${r.color}" aria-pressed="${P.includes(i)}" title="${esc(rname(i))}">${esc(short?(S.names[i]?S.names[i][0].toUpperCase():i+1):(S.names[i]||'Bed '+(i+1)))}</button>`).join('')};
 function setPay(it,n){const P=new Set(payers(it).map(i=>i+1));P.has(n)?P.delete(n):P.add(n);if(!P.size)return toast('Someone has to pay for it');const v=PAY([...P].join(''));delete it.pay;if(PAY(payers(it).map(i=>i+1).join(''))!==v)it.pay=v;refresh();commit()}
+$('iCub').onclick=()=>{const it=byId(sel);if(!it)return;if(it.sh===0)delete it.sh;else it.sh=0;refresh();commit()};
 $('ePay').onclick=e=>{const b=e.target.closest('[data-pay]'),it=byId(sel);if(b&&it)setPay(it,+b.dataset.pay)};
 $('eGot').onchange=()=>{const it=byId(sel);if(!it)return;if($('eGot').checked)it.got=true;else delete it.got;commit()};
 $('eP').onchange=()=>{const it=byId(sel);if(!it)return;const v=$('eP').value;if(v==='')delete it.p;else it.p=Math.min(100000,Math.max(0,+v));refresh();commit()};
@@ -1215,9 +1240,10 @@ addEventListener('keydown',e=>{const tg=e.target;if(/TEXTAREA|SELECT/.test(tg.ta
   if(measureOn&&e.key==='Escape')return $('tMeasure').click();
   if(fp.on){if(fp.carry){if(k==='q'||k==='e')return fpTurn(k==='e'?1:-1,e.shiftKey);if(k==='escape')return fpCancel();if(k==='g')return fpDrop();if(k==='delete'||k==='backspace'||k==='x'){const it=fp.carry.it;fp.carry=null;$('xh').className='';removeItem(it);sel=null;refresh();commit();return toast('Deleted')}}
     if(k==='g'){const t=fpTarget();if(t?.it)fpGrab(t.it);return}
+    if(k==='v')return setFly(!fp.fly);if(k===' '&&!e.repeat){const n=performance.now();if(n-(fp.sp||0)<320){fp.sp=0;setFly(!fp.fly)}else fp.sp=n}
     if(k==='escape')return walk(false);if(k==='t')return stairs();if(k==='e'){const g=fpTarget();if(g?.door)return setDoor(g.door,!g.door.open);if(g?.it&&EXT.use?.(g.it))return;const d=doors.filter(d=>d.lv===fp.lv).sort((a,b)=>Math.hypot(a.c[0]-fp.x,a.c[1]-fp.z)-Math.hypot(b.c[0]-fp.x,b.c[1]-fp.z))[0];if(d&&Math.hypot(d.c[0]-fp.x,d.c[1]-fp.z)<5)setDoor(d,!d.open);else toast('No door or curtain within reach');return}fp.keys.add(k);if(k.startsWith('arrow')||k===' ')e.preventDefault();return}
   if(KEYCAM[e.key]&&!e.ctrlKey&&!e.metaKey&&!e.altKey)return cam(KEYCAM[e.key]);
-  if(k==='f'&&!e.ctrlKey&&!e.metaKey)return walk(true);
+  if(k==='f'&&!e.ctrlKey&&!e.metaKey)return walk(true);if(k==='v'&&!e.ctrlKey&&!e.metaKey)return spectate();
   if((e.ctrlKey||e.metaKey)&&k==='z'){e.preventDefault();return e.shiftKey?redo():undo()}
   if((e.ctrlKey||e.metaKey)&&k==='y'){e.preventDefault();return redo()}
   if(e.key==='Escape'){if(!sel&&focus.room)return cam('over');return select(null)}const it=byId(sel);if(!it)return;
@@ -1271,7 +1297,7 @@ function renderList(){const el=$('hList');if(!el)return;el.innerHTML='';
     row.onclick=()=>{if(!lvOn(it.lv))setMode('both');select(it.id)};el.append(row)}}
 
 /* ---------- budget ---------- */
-const CATG={Sleep:'bed mattress mybed nst2 canopy loftbed bunk rbed hammock',Seating:'futon poang sofa sect chair ochair stool bean',Tables:'table ldesk rtable console',Storage:'dresser tvdres shelf rack wshelf box boxes',Lighting:'lamp tlamp lights led neon lava disco',Tech:'router laptop tv tvtop monitor pc sbar micro',Decor:'canvas poster rug plant mirror clock pin'};
+const CATG={Sleep:'bed mattress mybed nst2 canopy loftbed bunk rbed hammock',Seating:'futon poang sofa sect chair ochair stool bean',Tables:'table ldesk rtable console',Storage:'dresser tvdres shelf rack wshelf box boxes',Lighting:'lamp tlamp lights led neon lava disco',Tech:'trilap tball dock kbd gconsole router laptop tv tvtop monitor pc sbar micro',Decor:'canvas poster rug plant mirror clock pin'};
 const CATC={Sleep:'#3b82c4',Seating:'#c4553a',Tables:'#d4a017',Storage:'#3f9a5c',Lighting:'#f59e0b',Tech:'#6366f1',Decor:'#d946ef','Fun & other':'#6b7280'};
 const catOf=it=>{const k=specOf(it).kind;for(const [c,l] of Object.entries(CATG))if(l.split(' ').includes(k))return c;return 'Fun & other'};
 const newPrice=it=>{const s=specOf(it);return s.parts?s.parts.reduce((a,p)=>a+(p.p||0),0):s.p||0};
@@ -1330,10 +1356,11 @@ $('calcCsv').onclick=()=>{const q=v=>`"${String(v).replace(/"/g,'""')}"`,B=budge
 /* ---------- ready-made designs: every one keeps the bed, nightstand, futon, TV dresser, TV and the roommates' own beds ---------- */
 const PR=(()=>{const N=Math.PI,E=-P2,WW=P2,up=l=>l.map(o=>({...o,lv:1})),u=l=>l.map(o=>({...o,b:'used'})),c=(l,col)=>l.map(o=>({...o,c:col}));
   // bedroom 1: bed in the far corner with its head on the back wall, then the nightstand, then the desk, so there is room to sit and the door side stays open
-  const b1=(d,ch,dc,cc)=>[{k:'mybed',x:17.15,z:10.7,r:N},{k:'mynst',x:13.95,z:13.45,r:N},{k:d,x:11.5,z:13.32,r:N,b:'used',c:dc},{k:ch,x:11.5,z:12,b:'used',c:cc}];
-  const tv=(x=38.6)=>[{k:'mytvd',x,z:.8},{k:'hisense',x,z:.8}],fut=(z=9.3,x=38.6)=>[{k:'myfuton',x,z,r:N}];
+  const b1=(d,ch,dc,cc)=>[{k:'mybed',x:17.15,z:10.7,r:N},{k:'mynst',x:13.95,z:13.45,r:N},{k:d,x:11.5,z:13.32,r:N,b:'used',c:dc},{k:ch,x:11.5,z:12,b:'used',c:cc},{k:'mylap',x:11.5,z:13.6,r:N},{k:'myball',x:12.95,z:12.78,r:N}];
+  const tv=(x=38.6)=>[{k:'mytvd',x,z:.72},{k:'hisense',x,z:.72},{k:'xsx',x:x-2.6,z:.72},{k:'xss',x,z:.8},{k:'xone',x:x+2,z:.72}],fut=(z=9.3,x=38.6)=>[{k:'myfuton',x,z,r:N}];
   const full={k:'ownfull',x:13,z:3.36},txl={k:'owntxl',x:43.48,z:7.3};
-  const desk2=(d,ch,dep=.82)=>[{k:d,x:15.97-dep,z:9.3,r:E,b:'used'},{k:ch,x:13.95,z:9.3,r:WW,b:'used'}],desk3=(d,ch,dep=.82,x=41.1)=>[{k:d,x,z:W-.03-dep,r:N,b:'used'},{k:ch,x,z:W-dep-1.25,b:'used'}];
+  const desk2=(d,ch,dep=.82)=>[{k:d,x:15.97-dep,z:9.3,r:E,b:'used'},{k:ch,x:13.95,z:9.3,r:WW,b:'used'},{k:'ownmon',x:15.55,z:9.95,r:E},{k:'ownlap',x:15.35,z:8.2,r:E},{k:'ownkbd',x:14.72,z:9.95,r:E}],desk3=(d,ch,dep=.82,x=41.1)=>[{k:d,x,z:W-.03-dep,r:N,b:'used'},{k:ch,x,z:W-dep-1.25,b:'used'},{k:'ownmon2',x:x+.65,z:W-.42,r:N},{k:'ownlap',x:x-.95,z:W-.58,r:N}];
+  const dark=l=>l.map(o=>o.k==='desk'?{...o,c:'#1f2024'}:o);
   const stools=(k='ik_franklin',m='used')=>[{k,x:31.3,z:.95,r:E,b:m},{k,x:31.3,z:2.75,r:E,b:m}];
   const eat=u([{k:'ik_melltorp',x:29.3,z:12.6}]).concat([{k:'ik_adde',x:27.4,z:12.6,r:WW},{k:'ik_adde',x:31.2,z:12.6,r:E}]);
   return [
@@ -1341,20 +1368,29 @@ const PR=(()=>{const N=Math.PI,E=-P2,WW=P2,up=l=>l.map(o=>({...o,lv:1})),u=l=>l.
      ...b1('ik_micke','och'),{k:'ik_tagarpu',x:19.1,z:5.95},
      ...tv(),...fut(),{k:'ik_lackct',x:38.6,z:5.7,b:'used'},{k:'ik_tagarpu',x:34.8,z:9.9},...stools(),
      ...up([full,...desk2('desk','och',1),{k:'ik_tagarpu',x:7.1,z:8.4},txl,...desk3('desk','och',1,41.4),{k:'ik_tagarpu',x:37.45,z:4.4}])]},
+   {id:'setup',name:'The full setup',blurb:'Everyone brings their gear. A corner battle station with four screens, a desk each upstairs, and three consoles on a TV wall with neon, LEDs, foosball and a disco ball.',items:[
+     {k:'mybed',x:17.18,z:8.95,r:0},{k:'mynst',x:13.95,z:6.12},{k:'ldesk',x:12.19,z:11.64,r:E,b:'used',c:'#1b1c20'},{k:'och',x:11.2,z:10.35,r:.5,b:'used'},
+     {k:'mylap',x:11.7,z:13.45,r:N},{k:'myball',x:13.65,z:12.55,r:N-.4},{k:'mydock',x:13.95,z:13.55,r:N+.5},{k:'mymon',x:14.25,z:11.3,r:E},{k:'tlamp',x:14.2,z:9.65,b:'used',c:'#33363c'},
+     {k:'led',x:12.2,z:W,r:N,y:4.7,c:'#8a4dff'},{k:'led',x:19.7,z:8.95,r:E,y:3.6,c:'#38c6ff'},{k:'p2436',x:16.6,z:W,r:N,y:5.4,c:'#241a3d'},{k:'p2436',x:18.7,z:W,r:N,y:5.4,c:'#0e3a4a'},
+     ...tv(),{k:'router',x:41.2,z:.72},{k:'led',x:38.6,z:0,r:0,y:3.2,c:'#8a4dff'},{k:'neon',x:38.6,z:0,r:0,y:6.3},{k:'lights',x:38.6,z:0,r:0,y:7.9},{k:'c2436',x:35,z:0,r:0,y:6.3,c:'#1f8a8a'},{k:'mfr',x:43.3,z:.85,c:'#22242a',b:'used'},
+     {k:'rug8',x:38.6,z:6,c:'#2b2d3a',b:'used'},...fut(9.6),{k:'bean',x:34,z:6.6,c:'#5a37c9',b:'used'},{k:'bean',x:43.2,z:6.6,c:'#1f8a8a',b:'used'},{k:'ik_lackct',x:38.6,z:5.7,b:'used'},{k:'ik_lackst',x:42.9,z:9.7},{k:'star',x:42.9,z:9.7},
+     {k:'ik_kallax42',x:39.4,z:13.5,r:N,c:'#2b2b2d',b:'used'},{k:'disco',x:37.6,z:13.5},{k:'rec',x:40.8,z:13.5,r:N,b:'used'},{k:'plant',x:44.4,z:13.4},{k:'foos',x:28.95,z:12.55,b:'used'},{k:'dart',x:32.3,z:0,r:0,y:5.7,b:'used'},{k:'hoop',x:33.4,z:W,r:N,y:6.4},{k:'capy',x:34.2,z:12.8,r:WW},
+     ...stools(),...up([{...full,c:'#2a2c33'},...dark(desk2('desk','och',1)),{k:'led',x:13,z:0,r:0,y:3.6,c:'#00c2ff'},{k:'ik_tagarpu',x:7.1,z:8.4},{...txl,c:'#22242b'},...dark(desk3('desk','och',1,41.4)),{k:'led',x:L,z:7.3,r:E,y:1.6,c:'#38e07b'},{k:'ik_tagarpu',x:37.45,z:4.4},
+       {k:'bean',x:18.2,z:2,c:'#c4553a',b:'used'},{k:'bean',x:18.2,z:5.6,c:'#3b82c4',b:'used'},{k:'ik_tagarpu',x:21,z:.6},{k:'lights',x:30.5,z:10.93,r:N,y:3.35}])]},
    {id:'smart',name:'Smart budget',blurb:'Every room finished for cheap: new IKEA basics, used for anything over $40.',items:[
      ...b1('ik_micke','och'),{k:'ik_tagarp',x:19.1,z:5.95},{k:'p2436',x:17.15,z:W,r:N,y:5.8},{k:'ik_kallax24',x:15.6,z:6.08,b:'used'},
      ...tv(),{k:'c2436',x:38.6,z:0,r:0,y:7.1,b:'used'},{k:'ik_rug',x:38.6,z:5.9},...fut(),{k:'ik_lackct',x:38.6,z:5.7,b:'used'},{k:'ik_poang',x:43.5,z:6,r:E,b:'used'},{k:'ik_lackst',x:42.85,z:9.3},{k:'ik_tagarp',x:34.8,z:9.9},{k:'plant',x:44.4,z:13.4},{k:'ik_kallax33',x:41.6,z:13.5,r:N,b:'used'},
      ...stools(),...eat,{k:'trash',x:15.9,z:4.35},
      ...up([full,...desk2('ik_micke','och'),{k:'ik_storkt',x:7.42,z:6.05,r:WW,b:'used'},{k:'ik_tagarp',x:7.1,z:8.4},txl,...desk3('ik_micke','och'),{k:'ik_lackst',x:40.85,z:4.85},{k:'ik_storkt',x:44.03,z:13.36,r:N,b:'used'},{k:'ik_tagarp',x:37.45,z:4.4},
        {k:'ik_kallax24',x:16.96,z:2,r:WW,b:'used'},{k:'bean',x:19.3,z:3.4,b:'used'},{k:'ik_tagarpu',x:21,z:.6},{k:'lights',x:30.5,z:10.93,r:N,y:3.35}])]},
-   {id:'gamer',name:'Gamer den',blurb:'LED strips, neon and bean bags around the TV, a gaming desk on the landing, and a PC setup in your room. Bring your own PC.',items:[
-     ...b1('ik_micke','gch','#1d1e22'),{k:'mon',x:11.2,z:13.62,r:N,b:'used'},{k:'pc',x:12.82,z:13.32,r:N,b:'own'},{k:'router',x:36,z:.8},{k:'led',x:15.6,z:W,r:N,y:3.3,c:'#ff2e88'},{k:'p2436',x:11.5,z:W,r:N,y:5.6,c:'#241a3d'},{k:'p2436',x:19.7,z:10.6,r:E,y:5.4,c:'#0e3a4a'},{k:'ik_tagarpu',x:19.1,z:5.95},
+   {id:'gamer',name:'Gamer den',blurb:'LED strips, neon and bean bags around the TV, and a gaming desk on the landing.',items:[
+     ...b1('ik_micke','gch','#1d1e22'),{k:'router',x:41.2,z:.72},{k:'led',x:15.6,z:W,r:N,y:3.3,c:'#ff2e88'},{k:'p2436',x:11.5,z:W,r:N,y:5.6,c:'#241a3d'},{k:'p2436',x:19.7,z:10.6,r:E,y:5.4,c:'#0e3a4a'},{k:'ik_tagarpu',x:19.1,z:5.95},
      ...tv(),{k:'led',x:38.6,z:0,r:0,y:3.5,c:'#8a4dff'},{k:'neon',x:38.6,z:0,r:0,y:7},{k:'rug5',x:38.6,z:5.6,c:'#2b2d3a',b:'used'},...fut(9.2),{k:'bean',x:34.2,z:6.2,c:'#5a37c9',b:'used'},{k:'bean',x:43,z:6.2,c:'#1f8a8a',b:'used'},{k:'mfr',x:43.2,z:.85,r:0,c:'#22242a',b:'used'},{k:'ik_lackst',x:42.85,z:9.3},{k:'p2436',x:32.9,z:W,r:N,y:5.4,c:'#5c1f3d'},{k:'p2436',x:41.5,z:W,r:N,y:5.4,c:'#1d3557'},{k:'ik_tagarpu',x:34.7,z:9.9},
      ...stools(),...up([{...full,c:'#2a2c33'},...desk2('desk','gch',1),{k:'led',x:13,z:0,r:0,y:3.6,c:'#00c2ff'},{k:'ik_tagarpu',x:7.1,z:8.4},{...txl,c:'#22242b'},...desk3('desk','gch',1,41.4),{k:'led',x:L,z:7.3,r:E,y:1.6,c:'#38e07b'},{k:'ik_tagarpu',x:37.45,z:4.4},
        {k:'gdesk',x:17.6,z:3.4,r:WW,b:'used'},{k:'gch',x:19.25,z:3.4,r:E,b:'used'},{k:'led',x:16.3,z:3.4,r:WW,y:3.6,c:'#ff2e88'},{k:'ik_tagarpu',x:21,z:.6}])]},
-   {id:'fun',name:'Fun house',blurb:'The cheapest setup, plus every silly thing that fits: a capybara, a T-rex, a disco ball, darts and hoops. Bring your own PC.',items:[
-     ...b1('ik_micke','och'),{k:'mon',x:11.2,z:13.62,r:N,b:'used'},{k:'pc',x:12.82,z:13.32,r:N,b:'own'},{k:'ik_tagarpu',x:19.1,z:5.95},{k:'led',x:17.15,z:W,r:N,y:3.4,c:'#38c6ff'},{k:'cone',x:15.2,z:6.1},{k:'flag',x:19.7,z:10.6,r:E,y:5.6,c:'#1f8a8a'},
-     ...tv(),{k:'router',x:36,z:.8},{k:'led',x:38.6,z:0,r:0,y:3.5,c:'#ff4fa3'},{k:'rug5',x:38.6,z:5.8,c:'#d9b13a',b:'used'},...fut(),{k:'bean',x:34.1,z:6.2,c:'#5a37c9',b:'used'},{k:'bean',x:43.2,z:6.2,c:'#e0702c',b:'used'},{k:'ik_lackst',x:42.85,z:9.3},{k:'disco',x:42.85,z:9.3},{k:'bear',x:43.3,z:12.7,r:-2.4,b:'used'},{k:'dino',x:28.9,z:12.5,r:WW,b:'used'},{k:'dart',x:33.3,z:0,r:0,y:5.7,b:'used'},{k:'hoop',x:33,z:W,r:N,y:6.4},{k:'capy',x:34.6,z:12.4,r:2.2},{k:'neon',x:38.6,z:0,r:0,y:7,c:'#38c6ff'},
+   {id:'fun',name:'Fun house',blurb:'The cheapest setup, plus every silly thing that fits: a capybara, a T-rex, a disco ball, darts and hoops.',items:[
+     ...b1('ik_micke','och'),{k:'ik_tagarpu',x:19.1,z:5.95},{k:'led',x:17.15,z:W,r:N,y:3.4,c:'#38c6ff'},{k:'cone',x:15.2,z:6.1},{k:'flag',x:19.7,z:10.6,r:E,y:5.6,c:'#1f8a8a'},
+     ...tv(),{k:'router',x:41.2,z:.72},{k:'led',x:38.6,z:0,r:0,y:3.5,c:'#ff4fa3'},{k:'rug5',x:38.6,z:5.8,c:'#d9b13a',b:'used'},...fut(),{k:'bean',x:34.1,z:6.2,c:'#5a37c9',b:'used'},{k:'bean',x:43.2,z:6.2,c:'#e0702c',b:'used'},{k:'ik_lackst',x:42.85,z:9.3},{k:'disco',x:42.85,z:9.3},{k:'bear',x:43.3,z:12.7,r:-2.4,b:'used'},{k:'dino',x:28.9,z:12.5,r:WW,b:'used'},{k:'dart',x:33.3,z:0,r:0,y:5.7,b:'used'},{k:'hoop',x:33,z:W,r:N,y:6.4},{k:'capy',x:34.6,z:12.4,r:2.2},{k:'neon',x:38.6,z:0,r:0,y:7,c:'#38c6ff'},
      ...stools(),...up([full,...desk2('desk','och',1),{k:'led',x:13,z:0,r:0,y:3.6,c:'#38e07b'},{k:'ik_tagarpu',x:7.1,z:8.4},txl,...desk3('desk','och',1,41.4),{k:'ik_tagarpu',x:37.45,z:4.4},{k:'led',x:L,z:7.3,r:E,y:1.6,c:'#ffd23d'},{k:'cutout',x:18.4,z:.6},{k:'bean',x:18.2,z:3.4,c:'#3f9a5c',b:'used'},{k:'skate',x:20.6,z:4.6,r:.3,b:'used'},{k:'ik_tagarpu',x:21,z:.6},{k:'lights',x:30.5,z:10.93,r:N,y:3.35}])]},
    {id:'cozy',name:'Cozy warm',blurb:'Wood tones, a warm rug, plants, string lights and lots of soft lamps.',items:[
      ...b1('ik_micke','och','#b98a5c','#7a5a40'),{k:'rug5',x:14.6,z:9.4,c:'#c79a6b',b:'used'},{k:'lights',x:19.7,z:9.1,r:E,y:6.4},{k:'lamp',x:13.5,z:6.05,b:'used'},{k:'plant',x:18.9,z:6.15},
@@ -1511,7 +1547,7 @@ const SETUI=[
  ['Placing',[['grid','Grid','sw','Fine lines follow the snap size, darker every foot and every 5 feet'],['snap','Snap','seg',[[0,'Off'],[1,'1"'],[3,'3"'],[6,'6"'],[12,"1'"]]],
    ['rsnap','Rotation snap for the ring','seg',[[0,'Off'],[1,'1°'],[5,'5°'],[15,'15°'],[45,'45°']]],['gizmo','Move and rotate handles','sw','Arrows slide a piece in one direction, the green ring turns it'],
    ['block','No clipping','sw','Pieces stop at walls, counters and other furniture']]],
- ['Walking',[['height','Your height','range',[54,80],'Your eyes sit about 4½" below the top of your head',v=>fi(v/12)]]],
+ ['Walking',[['height','Your height','range',[54,80],'Your eyes sit about 4½" below the top of your head',v=>fi(v/12)],['walkv','Walking speed','range',[1,15],'3 mph is a normal walk. Hold Shift to go twice as fast',v=>v+' mph']]],
  ['Experimental',[['fun','Living apartment','sw','Working sinks, shower, toilet, appliances, TV and lamps in walk mode, pets, and a gaming PC you can sit down at'],['out','Outside and the building','sw','A view out the windows, plus a hallway, elevator, stairs and street to explore'],['sound','Sounds','sw','Water, switches and game sounds'],['packs','','packs']]],
  ['Bedrooms',[['names','Who lives where','names',null,'Saved in this browser, and sent along with share codes']]]];
 function saveS(){store.set(SKEY,S)}
@@ -1533,7 +1569,7 @@ $('setBody').addEventListener('input',e=>{const t=e.target;
 $('bSet').onclick=()=>{$('set').hidden=!$('set').hidden;if(!$('set').hidden)renderSettings()};$('setX').onclick=()=>$('set').hidden=true;
 $('setReset').onclick=()=>{Object.assign(S,DEF,{names:S.names});saveS();applySettings();renderSettings();toast('Settings reset. Bedroom names kept.')};
 function applySettings(k){labelsOn=fp.on?false:S.labels;gridOn=S.grid;blockOn=S.block;snapIn=+S.snap;ceilOn=S.ducts;zoneG.visible=S.paths;
-  fp.eye=(S.height-4.5)/12;$('fpEye').value=S.height;$('fpEyeV').textContent=fi(S.height/12);
+  if(!k||k==='walkv')fpSync();  fp.eye=(S.height-4.5)/12;$('fpEye').value=S.height;$('fpEyeV').textContent=fi(S.height/12);
   if(!k||k==='snap')makeGrids();if(!k||k==='quality')setQuality(S.quality);if(!k||k==='fun'||k==='out')syncPacks();applyVis()}
 
 /* ---------- cutaway: hide walls (and the doors and pictures on them) between the camera and what it looks at ---------- */
@@ -1594,7 +1630,11 @@ function applyArea(id,list){items.filter(it=>areaOf(it)===id).forEach(removeItem
 const HINT=$('hint').textContent;
 const fp={on:false,yaw:-P2,pitch:0,lv:0,x:3,z:2.5,h:0,hv:0,eye:(S.height-4.5)/12,keys:new Set(),look:null,moved:0,carry:null,n:0};
 // can you stand on floor lv here? Open-to-below only stops your center, so you can step off the stair onto the landing edge.
+const leafB=new THREE.Box3();
+// an open door or appliance door in the way. If it swung into you, you can always step out of it.
+function leafHit(d,x,z,lv){if(!d.open||!d.solid||d.lv!==lv)return false;const p=d.solid.position;if(Math.hypot(p.x-x,p.z-z)>5)return false;const b=leafB.setFromObject(d.solid),m=.42,at=(a,c)=>a>b.min.x-m&&a<b.max.x+m&&c>b.min.z-m&&c<b.max.z+m;return at(x,z)&&!(fp.on&&fp.lv===lv&&at(fp.x,fp.z))}
 function fpFree(x,z,lv,skip){if(x<.5||x>L-.5||z<.5||z>W-.5)return false;const P=R(x-.6,z-.6,x+.6,z+.6);
+  if(doors.some(d=>leafHit(d,x,z,lv))||EXT.leaf.some(d=>leafHit(d,x,z,lv)))return false;
   if(obs[lv].some(o=>!o.soft&&o.name!=='Spiral stair'&&(o.hole?inside(x,z,o.poly):overlap(P,o.poly,0)))||doors.some(d=>!d.open&&d.lv===lv&&!d.fx&&overlap(P,d.poly,0)))return false;
   return !items.some(j=>j.lv===lv&&j!==skip&&specOf(j).kind!=='capy'&&j!==fp.carry?.it&&!isRug(j)&&!specOf(j).wall&&layer(j)==='floor'&&overlap(P,corners(j),0))}
 // height of the stair tread under (x,z): null off the stair, -1 at the center pole. Ramps smoothly between treads.
@@ -1602,23 +1642,41 @@ function stairH(x,z){const dx=x-ST.x,dz=z-ST.z,rho=Math.hypot(dx,dz);if(rho>ST.r
   const u=((Math.atan2(-dz,dx)-ST.A0+ST.step/2)%(2*Math.PI)+2*Math.PI)%(2*Math.PI),t=Math.min(ST.n-1,Math.max(0,ST.n-1-(u-ST.step/2)/ST.step));
   return (t+1)*F2/(ST.n+1)+.06}
 console.assert(EXT.surf.length===0,'add-ons load later');console.assert(Math.abs(stairH(ST.x+Math.cos(ST.A0)*1.2,ST.z-Math.sin(ST.A0)*1.2)-(F2*15/16+.06))<.01,'stairH self-check: top tread');
+// walking right beside the stair: stay clear of treads at head or chest height, moving away is always fine
+function stairClear(x,z){const dx=x-ST.x,dz=z-ST.z,q=Math.hypot(dx,dz);if(q>ST.r+.5||q<=ST.r+.1)return true;const h=stairH(ST.x+dx/q*(ST.r-.1),ST.z+dz/q*(ST.r-.1));return h<1.1||h>fp.eye+1.1||q>Math.hypot(fp.x-ST.x,fp.z-ST.z)}
 // every surface you could stand on at (x,z); you can only step to one within a foot of where your feet are
-function fpSurf(x,z){const s=stairH(x,z),out=[];if(s===-1)return out;if(s!=null)out.push(s);else if(fpFree(x,z,0))out.push(0);if(fpFree(x,z,1))out.push(F2);for(const f of EXT.surf)out.push(...f(x,z));return out}
+function fpSurf(x,z){const s=stairH(x,z),out=[];if(s===-1)return out;if(s!=null)out.push(s);else if(stairClear(x,z)&&fpFree(x,z,0))out.push(0);if(fpFree(x,z,1))out.push(F2);for(const f of EXT.surf)out.push(...f(x,z));return out}
 function fpTry(x,z){const c=fpSurf(x,z).filter(h=>Math.abs(h-fp.h)<=1.05);if(!c.length)return false;
   fp.h=c.reduce((a,b)=>Math.abs(b-fp.h)<Math.abs(a-fp.h)?b:a);fp.x=x;fp.z=z;fp.lv=fp.h>F2/2?1:0;return true}
-function walk(on,keep){fpStand();$('app').classList.toggle('walking',on);$('useTip').hidden=true;$('joy').hidden=!on||!matchMedia('(pointer:coarse)').matches;fp.jx=fp.jy=0;if(on&&pv.on)closePreview();if(on&&measureOn)$('tMeasure').click();if(!on&&fp.carry)fpDrop();if(on&&focus.room)exitFocus();fp.on=on;fp.keys.clear();$('fpBar').hidden=!on;$('xh').hidden=!on;$('bWalk').classList.toggle('on',on);controls.enabled=!on;
+const WALKHINT='W A S D walk · drag to look · Shift runs · click a piece to pick it up, Q and E turn it, click to set it down · click doors and curtains · walk onto the spiral stair from its bottom step (T jumps floors) · V or double-tap Space to spectate · Esc exits';
+function walk(on,keep){fpStand();fp.fly=false;fp.ju=0;$('app').classList.toggle('walking',on);$('useTip').hidden=true;$('joy').hidden=!on||!matchMedia('(pointer:coarse)').matches;fp.jx=fp.jy=0;if(on&&pv.on)closePreview();if(on&&measureOn)$('tMeasure').click();if(!on&&fp.carry)fpDrop();if(on&&focus.room)exitFocus();fp.on=on;fp.keys.clear();$('fpBar').hidden=!on;$('xh').hidden=!on;$('bWalk').classList.toggle('on',on);controls.enabled=!on;
   if(on){select(null);if(!fpSurf(fp.x,fp.z).some(h=>Math.abs(h-fp.h)<.05))Object.assign(fp,{x:3,z:2.5,lv:0,h:0,yaw:-P2,pitch:0});fp.hv=fp.h;labelsOn=false;setMode('both');
-    camera.fov=58;camera.updateProjectionMatrix();$('hint').classList.remove('gone');clearTimeout(walk.t);walk.t=setTimeout(()=>fp.on&&$('hint').classList.add('gone'),9000);$('hint').textContent='W A S D walk · drag to look · Shift runs · click a piece to pick it up, Q and E turn it, click to set it down · click doors and curtains · walk onto the spiral stair from its bottom step (T jumps floors) · Esc exits'}
+    camera.fov=58;camera.updateProjectionMatrix();$('hint').classList.remove('gone');clearTimeout(walk.t);walk.t=setTimeout(()=>fp.on&&$('hint').classList.add('gone'),9000);$('hint').textContent=WALKHINT;fpSync()}else $('flyPad').hidden=true;if(on){}
   else{$('hint').classList.remove('gone');try{document.exitPointerLock?.()}catch{}labelsOn=S.labels;camera.fov=40;camera.updateProjectionMatrix();applyVis();$('hint').textContent=HINT;if(!keep)cam('over')}}
-function fpStep(dt){const k=fp.keys,sp=(k.has('shift')?9:4.5)*dt; // about 3 mph walking
-  let f=(k.has('w')||k.has('arrowup'))-(k.has('s')||k.has('arrowdown')),s=(k.has('d')||k.has('arrowright'))-(k.has('a')||k.has('arrowleft'));f-=fp.jy||0;s+=fp.jx||0;
+// spectate: fly anywhere, straight through walls, like a spectator in a block game
+function setFly(on){if(on===!!fp.fly)return;if(fp.carry)fpDrop();fpStand();fp.fly=on;if(on)fp.h=fp.hv;
+  else{const at=(x,z)=>{const c=fpSurf(x,z).filter(h=>h<=fp.h+2.5);return c.length?Math.max(...c):null};let p=null;for(let q=0;q<=9&&!p;q+=.5)for(let a=0;a<(q?16:1)&&!p;a++){const x=fp.x+Math.cos(a*Math.PI/8)*q,z=fp.z+Math.sin(a*Math.PI/8)*q,h=at(x,z);if(h!=null)p={x,z,h}}Object.assign(fp,p||{x:3,z:2.5,h:0});fp.lv=fp.h>F2/2?1:0}
+  fpSync();$('hint').classList.remove('gone');clearTimeout(walk.t);walk.t=setTimeout(()=>fp.on&&$('hint').classList.add('gone'),9000);$('hint').textContent=on?'Spectating: W A S D fly · Space up · Shift down · scroll changes speed · you pass through everything · V lands':WALKHINT;wake()}
+let padOn=false;addEventListener('gamepadconnected',()=>{padOn=true;toast('Controller connected. It works in walk mode and in the games')});
+function padStep(dt){if(!padOn||document.getElementById('pc'))return [0,0];let p;try{p=[...navigator.getGamepads()].find(Boolean)}catch{}if(!p)return [0,0];const z=v=>Math.abs(v||0)<.18?0:v,b=n=>!!p.buttons[n]?.pressed,press=(n,k)=>{const on=b(n);if(on&&!fp['b'+n])dispatchEvent(new KeyboardEvent('keydown',{key:k}));fp['b'+n]=on};
+  fp.yaw-=z(p.axes[2])*2.4*dt;fp.pitch=Math.max(-1.5,Math.min(1.5,fp.pitch-z(p.axes[3])*1.9*dt));press(0,'e');press(3,'v');if(fp.fly)fp.h+=((p.buttons[7]?.value||0)-(p.buttons[6]?.value||0))*S.flyv*1.467*dt;return [-z(p.axes[1]),z(p.axes[0])]}
+const mph=v=>`${v} mph`;
+function fpSync(){const f=!!fp.fly;$('fpFly').setAttribute('aria-pressed',f);$('fpFly').textContent=f?'Land':'Spectate';$('fpStairs').hidden=f;$('flyPad').hidden=!f||!matchMedia('(pointer:coarse)').matches;const r=$('fpSpd');r.min=1;r.max=f?60:15;r.value=f?S.flyv:S.walkv;$('fpSpdV').textContent=mph(+r.value)}
+$('fpSpd').oninput=()=>{const v=+$('fpSpd').value;S[fp.fly?'flyv':'walkv']=v;saveS();$('fpSpdV').textContent=mph(v)};$('fpFly').onclick=()=>setFly(!fp.fly);
+for(const [id,v] of [['flyUp',1],['flyDn',-1]]){const b=$(id);b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);fp.ju=v};b.onpointerup=b.onpointercancel=()=>fp.ju=0}
+stage.addEventListener('wheel',e=>{if(!fp.on||!fp.fly)return;e.preventDefault();S.flyv=Math.max(1,Math.min(60,Math.round(S.flyv*(e.deltaY<0?1.18:.85)+(e.deltaY<0?.5:-.5))));saveS();fpSync()},{passive:false});
+function fpStep(dt){const k=fp.keys,sp=(fp.fly?S.flyv:S.walkv*(k.has('shift')?2:1))*1.467*dt;
+  let f=(k.has('w')||k.has('arrowup'))-(k.has('s')||k.has('arrowdown')),s=(k.has('d')||k.has('arrowright'))-(k.has('a')||k.has('arrowleft'));f-=fp.jy||0;s+=fp.jx||0;const pd=padStep(dt);f+=pd[0];s+=pd[1];
   if(fp.sit){if(f||s)fpStand();f=s=0}
   if(f||s){const n=Math.max(1,Math.hypot(f,s));f/=n;s/=n;const nx=fp.x+(-Math.sin(fp.yaw)*f+Math.cos(fp.yaw)*s)*sp,nz=fp.z+(-Math.cos(fp.yaw)*f-Math.sin(fp.yaw)*s)*sp;
-    fpTry(nx,nz)||fpTry(nx,fp.z)||fpTry(fp.x,nz)}
+    if(fp.fly){fp.x=nx;fp.z=nz}else{const dx=nx-fp.x,dz=nz-fp.z,m=Math.ceil(Math.hypot(dx,dz)/.2);for(let i=0;i<m;i++){const x=fp.x+dx/m,z=fp.z+dz/m;if(fpTry(x,z))continue;for(const q of EXT.leaf)if(leafHit(q,x,z,fp.lv))setDoor(q,false);fpTry(x,fp.z)||fpTry(fp.x,z)}}} // bump an open fridge or oven and it swings shut
+  if(fp.fly){const R2=S.out?700:140;fp.h+=(k.has(' ')-k.has('shift')+(fp.ju||0))*sp;fp.x=Math.max(-R2,Math.min(R2,fp.x));fp.z=Math.max(-R2,Math.min(R2,fp.z));fp.h=Math.max(S.out?-37:-8,Math.min(S.out?160:70,fp.h));fp.hv=fp.h;fp.lv=fp.h>F2-3?1:0}
   fp.hv+=(fp.h-fp.hv)*Math.min(1,dt*12);camera.position.set(fp.x,fp.hv+(fp.sit?fp.sit.eye:fp.eye),fp.z);camera.rotation.set(fp.pitch,fp.yaw,0,'YXZ');camera.updateMatrixWorld();
   if(fp.carry)fpCarry();else if(++fp.n%6===0){const t=fp.sit?null:fpTarget();$('xh').className=t?'hot':'';const tip=t?.door?(t.door.verb||((t.door.open?'Close ':'Open ')+t.door.label)):t?.it?((EXT.useLabel?.(t.it)?'E: '+EXT.useLabel(t.it)+' · ':'')+'click to move'):fp.sit?'Move to stand up':'';$('useTip').hidden=!tip;if(tip!==$('useTip').textContent)$('useTip').textContent=tip}}
 function fpSit(it,h,ahead=0){const s=specOf(it);fp.sit={back:{x:fp.x,z:fp.z},eye:h*IN+2.55};fp.x=it.x+Math.sin(it.r)*ahead;fp.z=it.z+Math.cos(it.r)*ahead;fp.h=fp.hv=lvY(it.lv);fp.lv=it.lv;fp.yaw=it.r+Math.PI;fp.pitch=0}
 function fpStand(){if(!fp.sit)return;Object.assign(fp,fp.sit.back);fp.sit=null}
+// from the normal view, start spectating right where the camera is
+function spectate(){const p=camera.position.clone(),d=controls.target.clone().sub(p).normalize();walk(true);setFly(true);Object.assign(fp,{x:p.x,z:p.z,h:p.y-fp.eye,yaw:Math.atan2(-d.x,-d.z),pitch:Math.asin(d.y)});fp.hv=fp.h}
 /* walk mode: pick up, carry, turn and set down pieces */
 const C0=new THREE.Vector2(0,0);
 const fpAim=()=>ray.setFromCamera(C0,camera);
@@ -1804,16 +1862,23 @@ $('planSave').onclick=()=>{const [a,b]=[...$('sheets').querySelectorAll('svg')],
 /* ---------- optional add-ons: separate files, fetched only while they are switched on in Settings ---------- */
 const PACK={fun:['./fun.js','Living apartment'],out:['./outside.js','Outside and the building']},packs={};
 const API={THREE,RoundedBoxGeometry,CSS2DObject,mat,ctex,wake,scene,hallStub,flyDone:()=>!flight,free,G,camera,controls,renderer,cv,stage,$,esc,toast,fp,doors,doorMeshes,exts,intWalls,glasses,gnd,ceilG,EXT,S,setS,saveS,store,specOf,byId,place,refresh,commit,areaOf,setDoor,corners,inside,support,fpFree,walk,fpSit,fpStand,fpTry,lampLights,shadeM,bulbM,steel,chrome,white,dark,cherry,brickT,calm,rnd,fi,get items(){return items},get objs(){return objs},get evening(){return evening},L,W,H1,F2,TOP,ST,IN};
+/* ---------- the tour: its own file, fetched when someone presses Tour ---------- */
+Object.assign(API,{PR,clean,tab,cam,select,spin,goHome,enterFocus,openPreview,openCmp,setSplit,openCalc,setFly,setTime,fly,
+  demoTape(){const t=newTape(new THREE.Vector3(31.2,.04,7.35));t.to.set(44.9,.04,7.35);t.rate=2.6;t.state='lock';tapes.push(t)},
+  resetTour(){$('set').hidden=true;if(!$('calc').hidden)closeCalc();if(photo.on)closePhoto();if(cmp.on)closeCmp();if(pv.on)closePreview();if(fp.on)walk(false,true);if(measureOn)$('tMeasure').click();[...tapes].forEach(dropTape);if(focus.room)exitFocus();closePick();select(null);spin(false);flight=null}});
+let touring=null;
+async function tour(){$('welcome').hidden=true;store.set('loft.tour',1);if(touring?.alive)return;if(document.getElementById('pc'))return;try{touring=(await import('./tour.js')).start(API)}catch(e){console.warn(e);toast('The tour could not load. Is tour.js next to index.html?')}}
+$('bTour').onclick=$('wGo').onclick=tour;$('wNo').onclick=()=>{$('welcome').hidden=true;store.set('loft.tour',1)};
 async function syncPacks(){if(!ready)return;for(const k of Object.keys(PACK)){const on=S[k];if(on&&!packs[k]){packs[k]={busy:true};try{const m=await import(PACK[k][0]);packs[k]=m.start(API);if(!S[k]){packs[k].stop();packs[k]=null}else setTime(+$('tTime').value);wake()}catch(e){console.warn(k,e);packs[k]=null;S[k]=false;saveS();toast(`${PACK[k][1]} could not load. Is ${PACK[k][0].slice(2)} next to index.html?`)}if(!$('set').hidden)renderSettings()}
   else if(!on&&packs[k]&&!packs[k].busy){packs[k].stop();packs[k]=null;delete EXT.panel[k];wake();if(!$('set').hidden)renderSettings()}}}
 
 function start(d){let list;try{list=clean(d?.items??migrate(store.get(KEY,null)??STARTER).items)}catch{list=clean(STARTER)}
-  applyNames();applySettings();load(list,false);renderTiers();renderCat();renderCost();openHistory();showSaves();if(framed)window.claude?.use?.('downloads').then(d=>{dl=d;showSaves()}).catch(()=>{});renderDesigns();renderPresets();renderCheck();renderList();cam('over');ready=true;syncPacks();if(d?.mode)setMode(d.mode);else applyVis();
+  applyNames();applySettings();load(list,false);renderTiers();renderCat();renderCost();openHistory();showSaves();if(framed)window.claude?.use?.('downloads').then(d=>{dl=d;showSaves()}).catch(()=>{});renderDesigns();renderPresets();renderCheck();renderList();cam('over');ready=true;syncPacks();$('welcome').hidden=!!store.get('loft.tour',0);if(d?.mode)setMode(d.mode);else applyVis();
   if(!framed&&location.hash.startsWith('#plan=')){tab('share');$('iCode').value=location.hash.slice(1);preview($('iCode').value)}}
 window.claude?.hot?.snapshot?.(()=>({items:JSON.parse(strip()),mode}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 encode({t:[1,'é']}).then(decode).then(o=>console.assert(o.t[1]==='é','share code round-trip failed'));
-window.__loft={items:()=>items,fpTarget,exts,VS,pv,openPreview,record,rf,EXT,packs,syncPacks,goHome,descr:describe,AREAS,areaOf,tapes,measureClick,cmp,openCmp,photo,openPhoto,shots,jobs,openPlan,free,controls,fly,setTime,cam,spin,renderer,budget,lines,PR,clean,load,openCalc,renderCheck,check,blocked,S,cutaway,thumbs:TH,fp,tcT,tcR,objs:()=>objs,intWalls,doors,setS,select,spawn,walk,fpGrab,fpDrop,act,stairH,fpTry,focus,enterFocus,startMove,stepMove,endMove,grids:()=>grids,camera,view:(p,t)=>{camera.position.set(...p);controls.target.set(...t);controls.update()}};
+window.__loft={scene,fpFree,items:()=>items,fpTarget,exts,VS,pv,openPreview,record,rf,EXT,packs,syncPacks,goHome,descr:describe,AREAS,areaOf,tapes,measureClick,cmp,openCmp,photo,openPhoto,shots,jobs,openPlan,free,controls,fly,setTime,cam,spin,renderer,budget,lines,PR,clean,load,openCalc,renderCheck,check,blocked,S,cutaway,thumbs:TH,fp,tcT,tcR,objs:()=>objs,intWalls,doors,setS,select,spawn,walk,fpGrab,fpDrop,act,stairH,fpTry,focus,enterFocus,startMove,stepMove,endMove,grids:()=>grids,camera,view:(p,t)=>{camera.position.set(...p);controls.target.set(...t);controls.update()}};
 </script>
 <noscript><main style="max-width:640px;margin:40px auto;padding:0 20px;font:17px/1.6 system-ui"><h1>Loft Lab: 3D apartment layout planner</h1><p>Plan an apartment in 3D before you move in. Drag real-size furniture around a two-level loft, check that everything fits, measure with a tape, compare designs side by side, add up what it costs, and split it between roommates.</p><p>Loft Lab needs JavaScript turned on to run.</p></main></noscript>
 </body>

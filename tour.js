@@ -1,0 +1,47 @@
+// Loft Lab tour: plays itself like a video, inside the real planner. Fetched only when someone starts it.
+// It never edits your layout: designs are shown with Preview, and anything that moves is only moved on screen.
+export function start(A,{auto=true}={}){
+const {$,fp,wake,calm}=A,wait=ms=>new Promise(r=>setTimeout(r,ms));let alive=true,run=0,i=0,play=auto,t0=0,left=0,raf=0,stepEnd=null;
+const room=()=>A.fly([29,7.2,21],[38.4,2.2,5]); // a doll's-house look at the living room
+const setup=()=>A.PR.find(p=>p.id==='setup')||A.PR[0];
+// moves something over time, and stops if the viewer skips ahead
+const tween=async(ms,f,id)=>{const s=performance.now();for(;;){if(!alive||id!==run)return;const k=calm.matches?1:Math.min(1,(performance.now()-s)/ms);f(k*k*(3-2*k));wake(4);if(k>=1)return;await new Promise(requestAnimationFrame)}};
+const own=()=>A.items.find(it=>!it.on&&!A.specOf(it).wall&&it.lv===0)||A.items[0];
+const reset=()=>{A.resetTour();A.setTime(+$('tTime').value)};
+const STEPS=[
+ {t:'Your place, in 3D',x:'Every wall, counter and stair is at real size. Drag to turn it, scroll or pinch to zoom, right-drag to slide.',s:7,go:()=>{A.goHome();A.spin(true)}},
+ {t:'Home gets you back',x:'Lost in a corner? Home always shows the whole apartment again.',s:5,el:'#bHome',go:async id=>{A.cam('liv');await wait(2400);if(id===run)A.goHome()}},
+ {t:'Add furniture',x:'Search the catalog or add your own piece with exact inches. Colors show the rough price.',s:6,el:'#pane-add input',go:()=>{A.goHome();A.tab('add')}},
+ {t:'Move it around',x:'Drag a piece, or use its arrows and ring. It stops at walls and turns red if it blocks a door. Tap it to rename it, set a price or add a note.',s:8,el:'#insp',go:async id=>{const it=own();if(!it)return;A.cam(it.x>30?'liv':'over');A.select(it.id);const g=A.objs[it.id].g,z=g.position.z,d=it.z>7?-1.6:1.6;await wait(900);await tween(1300,k=>g.position.z=z+d*k,id);await tween(1300,k=>g.position.z=z+d*(1-k),id);A.place(it)}},
+ {t:'Design one room',x:'Pull a single room out and work on it by itself. The Designs tab then shows looks for just that room.',s:7,el:'#bRoom',go:()=>{A.enterFocus('liv');A.spin(true)}},
+ {t:'Ready-made designs',x:'Preview a finished design without touching yours. Then use all of it, or only one room.',s:8,el:'#pvBar',go:()=>{const p=setup();A.tab('designs');A.openPreview({name:p.name,list:A.clean(p.items),cmp:'p:'+p.id});room()}},
+ {t:'Compare two designs',x:'Slide between any two, and see the cost and what changes.',s:7,top:1,go:async id=>{A.openCmp('now','p:'+setup().id);room();await wait(700);await tween(1700,k=>A.setSplit(.5-.32*k),id);await tween(2200,k=>A.setSplit(.18+.62*k),id)}},
+ {t:'Walk around',x:'W A S D to move, drag to look, Shift to run. On a phone, use the round stick. The Speed slider goes up to 15 mph.',s:9,el:'#fpBar',go:async id=>{A.walk(true);Object.assign(fp,{x:28.5,z:9.4,h:0,hv:0,lv:0,yaw:-1.35,pitch:-.08});await wait(500);const x=fp.x;await tween(6500,k=>{if(fp.on)A.fpTry(x+7.2*k,fp.z);fp.yaw=-1.35+k*.95},id)}},
+ {t:'Spectate',x:'Tap Spectate, press V, or double-tap Space, and fly through walls. Space goes up, Shift goes down, and scrolling changes speed.',s:8,el:'#fpFly',go:async id=>{A.walk(true);A.setFly(true);await tween(6800,k=>Object.assign(fp,{x:31+6*k,z:27-17*k,h:6-5.4*k,yaw:-.28+.2*k,pitch:-.2+.1*k}),id)}},
+ {t:'Measure anything',x:'Tap two spots and a tape rolls out between them. It grabs onto walls and furniture edges.',s:7,el:'#tMeasure',go:async id=>{A.goHome();room();await wait(1300);if(id===run)A.demoTape()}},
+ {t:'Know what it costs',x:'Pick new, used or already owned for each piece, and who pays. It totals tax, delivery and each person\'s share.',s:7,go:()=>{A.goHome();A.openCalc()}},
+ {t:'Photos and floor plans',x:'Photo takes a clean picture with soft shadows. Plan makes a printable floor plan with every size on it.',s:6,el:'#bShot',go:()=>{A.goHome();room()}},
+ {t:'History keeps everything',x:'Every change is saved with a picture. Open an old version, look around it, and bring back all of it or one room.',s:6,el:'#hist',go:()=>{A.goHome();A.tab('history')}},
+ {t:'Experimental extras',x:'Turn on working sinks and appliances, a pet capybara, an arcade on the laptops and consoles, and a whole street outside. They stay off until you want them.',s:9,el:'#packUI',go:async()=>{$('bSet').click();await wait(150);$('packUI')?.scrollIntoView({block:'center'})}},
+ {t:'Share it',x:'Send one room or the whole place as a link. Your roommates open it in their own browser, and nothing is uploaded.',s:6,el:'#bShare',go:()=>{A.goHome();A.tab('share')}},
+ {t:'That\'s it',x:'Nothing in your layout changed. Hit Tour any time to see this again.',s:6,go:()=>{A.goHome();A.tab('designs');A.spin(true)}}];
+const root=document.createElement('div');root.id='tour';root.innerHTML=`<style>#tour{position:fixed;inset:0;z-index:40;pointer-events:none}#tour .ring{position:fixed;border-radius:14px;box-shadow:0 0 0 3px #ffd23d,0 0 0 9px rgba(255,210,61,.28),0 0 40px rgba(0,0,0,.5);transition:left .35s,top .35s,width .35s,height .35s,opacity .2s}
+ #tour .card{pointer-events:auto;position:fixed;left:50%;transform:translateX(-50%);width:min(560px,calc(100vw - 20px));background:#17191c;color:#fff;border-radius:16px;padding:14px 16px 12px;box-shadow:0 18px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.12);font:15px/1.45 Archivo,system-ui,sans-serif}
+ #tour h3{color:#fff;letter-spacing:0;text-transform:none;margin:0 0 3px;font-size:18px;line-height:1.2}#tour p{margin:0;color:#dfe3e8}#tour .bars{display:flex;gap:4px;margin:12px 0 10px}#tour .bars button{all:unset;cursor:pointer;flex:1;height:14px;display:grid;align-items:center}#tour .bars button:focus-visible{outline:2px solid #ffd23d}#tour .bars i{display:block;height:4px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}#tour .bars i::after{content:'';display:block;height:100%;width:calc(var(--k,0)*100%);background:#ffd23d}
+ #tour .row{display:flex;gap:8px;align-items:center}#tour .row button{font:600 14px/1 Archivo,system-ui,sans-serif;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;cursor:pointer}#tour .row button.on{background:#ffd23d;color:#17191c;border-color:#ffd23d}#tour .row span{flex:1;color:#9aa3ad;font-size:13px}</style>
+ <div class="ring" style="opacity:0"></div><div class="card" role="dialog" aria-label="Tour of Loft Lab"><div aria-live="polite"><h3></h3><p></p></div><div class="bars">${STEPS.map((s,j)=>`<button data-j="${j}" aria-label="${A.esc(s.t)}"><i></i></button>`).join('')}</div><div class="row"><button data-a="play"></button><button data-a="back">Back</button><button data-a="next">Next</button><span></span><button data-a="end">Close</button></div></div>`;document.body.append(root);
+const q=s=>root.querySelector(s),ring=q('.ring'),card=q('.card'),bars=[...root.querySelectorAll('.bars i')];
+const seen=el=>{if(!el)return null;const r=el.getBoundingClientRect(),W=innerWidth,H=innerHeight;if(r.width<4||r.height<4||r.bottom<4||r.top>H-4||r.right<4||r.left>W-4)return null;return r};
+function layout(){const s=STEPS[i],r=s.el?seen(document.querySelector(s.el)):null,H=innerHeight,h=card.offsetHeight;ring.style.opacity=r?1:0;if(r){const x=Math.max(4,r.left-5),y=Math.max(4,r.top-5);Object.assign(ring.style,{left:x+'px',top:y+'px',width:Math.min(innerWidth-8,r.right+5)-x+'px',height:Math.min(H-8,r.bottom+5)-y+'px'})}
+  // stay out of the way of whatever is being pointed at
+  const low=H-h-14,top=s.top||r&&r.bottom>low-8&&r.top>h+30?14:low;card.style.top=top+'px'}
+function show(n){i=Math.max(0,Math.min(STEPS.length-1,n));run++;reset();const s=STEPS[i];q('h3').textContent=s.t;q('p').textContent=s.x;q('.row span').textContent=`${i+1} of ${STEPS.length}`;q('[data-a=back]').disabled=!i;q('[data-a=next]').textContent=i===STEPS.length-1?'Done':'Next';left=0;t0=performance.now();bars.forEach((b,j)=>b.style.setProperty('--k',j<i?1:0));
+  Promise.resolve(s.go?.(run)).catch(e=>console.warn('tour',e));const el=s.el&&document.querySelector(s.el);if(el&&!el.closest('#stage')&&!seen(el))el.scrollIntoView({block:'center'});else if(!s.el||el?.closest('#stage'))scrollTo({top:0});btn()}
+function btn(){const b=q('[data-a=play]');b.textContent=play?'Pause':'Play';b.classList.toggle('on',!play)}
+function frame(n){if(!alive)return;raf=requestAnimationFrame(frame);const d=n-t0;t0=n;if(play){left+=d;const k=Math.min(1,left/(STEPS[i].s*1000));bars[i].style.setProperty('--k',k);if(k>=1){if(i<STEPS.length-1)show(i+1);else{play=false;btn()}}}layout()}
+function end(){if(!alive)return;alive=false;run++;cancelAnimationFrame(raf);removeEventListener('keydown',key,true);reset();A.goHome();root.remove()}
+const key=e=>{const k=e.key;if(k==='Escape')end();else if(k==='ArrowRight')show(i+1);else if(k==='ArrowLeft')show(i-1);else if(k===' '&&!e.target.closest?.('#tour button')){play=!play;btn()}else if(k==='Tab'||k==='Enter'||k===' ')return;e.preventDefault();e.stopImmediatePropagation()};
+addEventListener('keydown',key,true);
+root.onclick=e=>{const j=e.target.closest('[data-j]')?.dataset.j,a=e.target.dataset.a;if(j!=null)show(+j);if(a==='play'){play=!play;btn()}if(a==='back')show(i-1);if(a==='next')i===STEPS.length-1?end():show(i+1);if(a==='end')end()};
+show(0);raf=requestAnimationFrame(frame);q('[data-a=play]').focus();
+return {show,end,STEPS,get i(){return i},get playing(){return play},get alive(){return alive}}}
